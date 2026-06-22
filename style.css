@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+:root{
+     /* Primary */
+--Purple600:hsl(246, 80%, 60%);
+--Orange300: hsl(15, 100%, 70%);
+--Blue300play: hsl(195, 74%, 62%);
+--Pink400study: hsl(348, 100%, 68%);
+--Green400exercise: hsl(145, 58%, 55%);
+--Purple700social: hsl(264, 64%, 52%);
+--Yellow300selfcare: hsl(43, 84%, 65%);
+/* ### Neutral */
+--Navy950:hsl(226, 43%, 10%);
+--Navy900:hsl(235, 46%, 20%);
+--Purple500:hsl(235, 45%, 61%);
+--Navy200: hsl(236, 100%, 87%);
+--white:hsla(0, 0%, 100%, 0.897);
+}
+body{
+    background-color: var(--Navy950);
+    margin:0 10px;
+}
+.Work{
+background-color: var(--Orange300);
+}
+.Play{
+    background-color: var(--Blue300play);
+}
+.Study{
+    background-color: var(--Pink400study);
+}
+.Exercise{
+    background-color: var(--Green400exercise);
+}
+.Social{
+    background-color: var(--Purple700social);
+}
+.Self-Care{
+    background-color: var(--Yellow300selfcare);
+}
+.Work,.Play,.Study,.Exercise,.Social,.Self-Care{
+        border-radius: 10px;
+        height:170px;
+        margin-block-end: 20px;
+        margin-inline-start: 10px;
+        margin-inline-end: 10px;
+        position: relative;
+        text-align:right;
+}
+  /* card */
+.card{
+        position: absolute;
+     width: 100%;
+    height:70%;
+    top: 30%;
+    background-color: var(--Navy900);
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    border-radius: 10px;
+    color: var(--Navy200);
+    z-index: 1;
+
+}  
+.action,h1{
+    color: var(--Navy200);
+}                    
+p{
+    padding-block-start: 20px;
+
+}
+h2{
+    font-size: medium;
+    color: var(--white);
+    text-align: left;
+}
+h3{
+     font-size: 30px;
+     font-weight: 1;
+    color: var(--white);
+    padding: 5px;
+}
+.report{
+    position: relative;
+        margin-block-end: 70px;
+
+}
+.for{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--Purple600);
+    border-radius: 10px;
+    height:140px;
+    margin-inline-start: 10px;
+    margin-block-start: 80px;
+    margin-inline-end: 10px;
+    position: relative;
+     z-index: 4;
+}  
+.days{
+    background-color: var(--Navy900);
+    height: 84px;
+    width: 95%;
+    border-radius: 10px;
+    text-align: center;
+    /* padding: 20px; */
+    padding-block-start: 20px;
+    margin-inline-end: 10px;
+    margin-inline-start: 10px;
+    position: absolute;
+    z-index: 2;
+    top: 80%;
+
+
+}
+button{
+    background-color: transparent;
+    border: none;
+    color: var(--Navy200);
+    margin-block-start: 10px;
+    padding: 20px;
+}
+button:hover{
+    color: var(--white);
+}
+img[alt="image-jeremy"]{
+    height:60px;
+    border:3px solid var(--white);
+    border-radius: 50%;
+
+}
+h1{
+font-size: medium;
+padding-inline-start: 20px;
+}
+h1+p{
+    color: var(--white);
+    font-size: 25px;
+    padding-inline-start: 20px;
+
+}
+@media(min-width:630px){
+.main{
+    margin-block-start: 150px;
+    margin-inline-start: 100px;
+    margin-inline-end: 100px;
+    display: grid;
+    grid-template-columns: repeat(4 ,1fr);
+    
+}
+.report{
+    grid-row:1/4;
+position: relative;
+bottom: 80px;
+margin-inline-start: 60px;
+
+
+}
+.for{
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    max-width: 200px;
+    
+
+}
+img[alt="image-jeremy"]{
+    margin-inline-end: 40%;
+    margin-block-end: 10%;
+}
+h1+p,h1{
+    padding: 0;
+
+
+}
+h1+p{
+    white-space: pre;
+     padding-inline-end: 150px;
+}
+h1{
+         padding-inline-start: 90px;
+         padding-block-end: 20px;
+
+}
+
+.days{
+    height: 175px;
+    width: 93%;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+        max-width: 200px;
+
+    
+}
+button{
+font-size: 15px;
+padding: 0;
+margin-block-start: 0px;
+}
+}
