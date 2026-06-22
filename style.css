@@ -21,7 +21,7 @@
 }
 body{
     background-color: var(--Navy950);
-    margin:0 10px;
+    margin:0 0.625rem;
 }
 .work{
 background-color: var(--Orange300);
@@ -42,11 +42,11 @@ background-color: var(--Blue300play);
     background-color: var(--Yellow300selfcare);
 }
 .work,.play,.study,.exercise,.social,.self-care{
-        border-radius: 10px;
-        height:170px;
-        margin-block-end: 20px;
-        margin-inline-start: 10px;
-        margin-inline-end: 10px;
+        border-radius: 0.625rem;
+        height:10.625rem;
+        margin-block-end: 1.25rem;
+        margin-inline-start: 0.625rem;
+        margin-inline-end: 0.625rem;
         position: relative;
         text-align:right;
 }
@@ -60,7 +60,7 @@ background-color: var(--Blue300play);
     display: flex;
     justify-content:space-around;
     align-items: center;
-    border-radius: 10px;
+    border-radius: 0.625rem;
     color: var(--Navy200);
     z-index: 1;
 
@@ -69,7 +69,7 @@ background-color: var(--Blue300play);
     color: var(--Navy200);
 }                    
 p{
-    padding-block-start: 20px;
+    padding-block-start: 1.25rem;
 
 }
 h2{
@@ -78,14 +78,14 @@ h2{
     text-align: left;
 }
 h3{
-     font-size: 30px;
+     font-size: 1.875rem;
      font-weight: 1;
     color: var(--white);
-    padding: 5px;
+    padding: 0.3125rem;
 }
 .report{
     position: relative;
-        margin-block-end: 70px;
+        margin-block-end: 4.375rem;
 
 }
 .for{
@@ -93,24 +93,24 @@ h3{
     justify-content: center;
     align-items: center;
     background-color: var(--Purple600);
-    border-radius: 10px;
-    height:140px;
-    margin-inline-start: 10px;
-    margin-block-start: 80px;
-    margin-inline-end: 10px;
+    border-radius: 0.625rem;
+    height:8.75rem;
+    margin-inline-start: 0.625rem;
+    margin-block-start: 5rem;
+    margin-inline-end: 0.625rem;
     position: relative;
      z-index: 4;
 }  
 .days{
     background-color: var(--Navy900);
-    height: 84px;
+    height: 5.25rem;
     width: 95%;
-    border-radius: 10px;
+    border-radius: 0.625rem;
     text-align: center;
-    /* padding: 20px; */
-    padding-block-start: 20px;
-    margin-inline-end: 10px;
-    margin-inline-start: 10px;
+    /* padding: 1.25rem; */
+    padding-block-start: 1.25rem;
+    margin-inline-end: 0.625rem;
+    margin-inline-start: 0.625rem;
     position: absolute;
     z-index: 2;
     top: 80%;
@@ -121,33 +121,33 @@ button{
     background-color: transparent;
     border: none;
     color: var(--Navy200);
-    margin-block-start: 10px;
-    padding: 20px;
+    margin-block-start: 0.625rem;
+    padding: 1.25rem;
 }
 button:hover{
     color: var(--white);
 }
 img[alt="image-jeremy"]{
-    height:60px;
-    border:3px solid var(--white);
+    height:3.75rem;
+    border:0.1875rem solid var(--white);
     border-radius: 50%;
 
 }
 h1{
 font-size: medium;
-padding-inline-start: 20px;
+padding-inline-start: 1.25rem;
 }
 h1+p{
     color: var(--white);
-    font-size: 25px;
-    padding-inline-start: 20px;
+    font-size: 1.5625rem;
+    padding-inline-start: 1.25rem;
 
 }
-@media(min-width:630px){
+@media(min-width:39.375rem){
 .main{
-    margin-block-start: 150px;
-    margin-inline-start: 100px;
-    margin-inline-end: 100px;
+    margin-block-start: 9.375rem;
+    margin-inline-start: 6.25rem;
+    margin-inline-end: 6.25rem;
     display: grid;
     grid-template-columns: repeat(4 ,1fr);
     
@@ -155,16 +155,16 @@ h1+p{
 .report{
     grid-row:1/4;
 position: relative;
-bottom: 80px;
-margin-inline-start: 60px;
+bottom: 5rem;
+margin-inline-start: 3.75rem;
 
 
 }
 .for{
-    height: 250px;
+    height: 15.625rem;
     display: flex;
     flex-direction: column;
-    max-width: 200px;
+    max-width: 12.5rem;
     
 
 }
@@ -179,26 +179,26 @@ h1+p,h1{
 }
 h1+p{
     white-space: pre;
-     padding-inline-end: 150px;
+     padding-inline-end: 9.375rem;
 }
 h1{
-         padding-inline-start: 90px;
-         padding-block-end: 20px;
+         padding-inline-start: 5.625rem;
+         padding-block-end: 1.25rem;
 
 }
 
 .days{
-    height: 175px;
+    height: 10.9375rem;
     width: 93%;
     display: grid;
     grid-template-columns: repeat(3,1fr);
-        max-width: 200px;
+        max-width: 12.5rem;
 
     
 }
 button{
-font-size: 15px;
+font-size: 0.9375rem;
 padding: 0;
-margin-block-start: 0px;
+margin-block-start: 0rem;
 }
 }
