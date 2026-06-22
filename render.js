@@ -4,7 +4,7 @@ const report = main.querySelector(".report");
   main.innerHTML=""
   main.appendChild(report)
  const view=data.map( function(ele){
-    const iconName = ele.title.replace(' ', '-');
+    const iconName = ele.title.replace(' ', '-').toLowerCase();
     let label=""
     if (timeFrame==="weekly"){
       label="Last Week";

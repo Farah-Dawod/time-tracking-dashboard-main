@@ -23,25 +23,25 @@ body{
     background-color: var(--Navy950);
     margin:0 10px;
 }
-.Work{
+.work{
 background-color: var(--Orange300);
 }
-.Play{
-    background-color: var(--Blue300play);
+.play{
+background-color: var(--Blue300play);
 }
-.Study{
+.study{
     background-color: var(--Pink400study);
 }
-.Exercise{
+.exercise{
     background-color: var(--Green400exercise);
 }
-.Social{
+.social{
     background-color: var(--Purple700social);
 }
-.Self-Care{
+.self-care{
     background-color: var(--Yellow300selfcare);
 }
-.Work,.Play,.Study,.Exercise,.Social,.Self-Care{
+.work,.play,.study,.exercise,.social,.self-care{
         border-radius: 10px;
         height:170px;
         margin-block-end: 20px;
